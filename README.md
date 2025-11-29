@@ -1,2 +1,2 @@
 # Laravel-Compiler
-To Minolang, PHP, Python and ava 
+To Minolang, PHP, Python and Java code
